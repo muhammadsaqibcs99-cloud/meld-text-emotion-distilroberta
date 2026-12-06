@@ -1,6 +1,6 @@
 # MELD Text Emotion Classifier (DistilRoBERTa)
 
-A one-day baseline for emotion recognition in conversation, fine-tuning DistilRoBERTa on the text of the MELD dataset. This is the text branch of my MSCS thesis work on multimodal emotion classification (text, audio, image), and the first step towards a full multimodal version.
+A baseline for emotion recognition in conversation, fine-tuning DistilRoBERTa on the text of the MELD dataset. This is the text branch of my MSCS thesis work on multimodal emotion classification (text, audio, image), and the first step towards a full multimodal version.
 
 ## Problem
 
